@@ -2,8 +2,9 @@
 
 # Before You Purchase
 ### Compatibility
-Java: 8-11 <br>
-Spigot versions: 1.8.8, 1.12.2, 1.16.4 (Others were not tested explicitly)
+Java: 8-11 (for 1.11-1.16.5) <br>
+Java: 16 (for 1.17) <br>
+Spigot versions: 1.11 - 1.17
 ### Installation
 PunishControl Spigot depends on SimplixCore.
 PunishControl BungeeCord depends on SimplixCore & Protocolize.
