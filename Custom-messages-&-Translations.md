@@ -39,7 +39,7 @@ You can edit the messages in a .properties right away. Changes won't be overridd
 
 **Message formats**
 
-Messages containing < or > are represented using the MiniMessage format. Their keys usually start with ‘comp' or 'dynamic.comp'.
+Messages containing < or > are represented using the MiniMessage format. Their keys usually start with `comp` or `dynamic.comp`.
 HEX colors are supported, Click & hover events can be added.
 Learn more here: https://docs.adventure.kyori.net/minimessage
 
