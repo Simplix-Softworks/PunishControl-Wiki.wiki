@@ -3,16 +3,6 @@ WIP
 # Translations
 PunishControl can easily be translated into multiple languages. We distinguish between the translations of menus and the translation of the plugin itself.
 
-## Menus
-> The menu folder is found in: <br>
-> plugins/PunishControl/lang
-
-**Available languages**
-| Locale | File | Translation | Availability
-|:-:|---|---|---|
-| English | en.properties | Native | Available |
-| German | de.properties | Native | Available |
-
 ## Localization
 > The lang folder is found in: <br>
 > plugins/PunishControl/lang
@@ -44,3 +34,44 @@ HEX colors are supported, Click & hover events can be added.
 Learn more here: https://docs.adventure.kyori.net/minimessage
 
 ![Example mini message](https://i.imgur.com/Ohixf2Y.png)
+
+
+## Menus
+> The menu folder is found in: <br>
+> plugins/PunishControl/lang
+
+**Available languages**
+| Locale | File | Translation | Availability
+|:-:|---|---|---|
+| English | en.properties | Native | Available |
+| German | de.properties | Native | Available |
+
+```json
+    "punishments": {
+      "itemType": "CHEST",
+      "displayName": {
+        "en": "§b§lBrowse Punishments",
+        "de": "§b§lDurchsuche Bestrafungen",
+        "locale-code-here": "Some translation"
+      },
+      "lore": {
+        "en": [
+          "",
+          "§7Click here to show punishments"
+        ],
+        "de": [
+          "",
+          "§7Alle Bestrafungen durchsuchen"
+        ],
+        "locale-code-here": [
+          "Some translations"
+        ]
+      },
+      "amount": 1,
+      "actionHandler": "Punishments",
+      "actionArguments": [],
+      "slots": [
+        31
+      ]
+    }
+```
