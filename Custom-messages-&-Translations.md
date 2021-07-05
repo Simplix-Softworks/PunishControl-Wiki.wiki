@@ -2,6 +2,7 @@
 PunishControl can easily be translated into multiple languages. We distinguish between the translations of menus and the translation of the plugin itself.
 
 ## Localization
+Main localization of PunishControl, used for example in commands.
 > The lang folder is found in: <br>
 > plugins/PunishControl/lang
 
@@ -35,6 +36,7 @@ Learn more here: https://docs.adventure.kyori.net/minimessage
 
 
 ## Menus
+Additional localization for menus. Can be found in the config files of the menus.
 > The menu folder is found in: <br>
 > plugins/PunishControl/lang
 
