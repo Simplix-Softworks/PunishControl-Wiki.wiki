@@ -1,5 +1,3 @@
-WIP
-
 # Translations
 PunishControl can easily be translated into multiple languages. We distinguish between the translations of menus and the translation of the plugin itself.
 
