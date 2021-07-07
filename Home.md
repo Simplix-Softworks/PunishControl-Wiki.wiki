@@ -2,10 +2,10 @@
 
 # Before You Purchase
 ### Compatibility
-Spigot or Paper: 1.12 - 1.17
+Spigot or Paper: 1.12 - 1.17+
 BungeeCord or Waterfall latest.
 Java: 8-11 (for 1.12-1.16.5) <br>
-Java: 16 (for 1.17) <br>
+Java: 16 (for 1.17+) <br>
 ### Installation
 PunishControl Spigot depends on SimplixCore.
 PunishControl BungeeCord depends on SimplixCore & Protocolize.
