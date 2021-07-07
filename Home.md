@@ -47,5 +47,3 @@ This frees from deciding how a player's violation should be handled over and ove
 #### Unban / Unmute reasons
 PunishControl features a way to log why a player's punishment was removed. This way you can keep track of your staff better.
 You can just append a reason when you unban a player: /unban <player> <reason>
-
-# Q&A
