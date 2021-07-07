@@ -14,8 +14,8 @@ Both dependencies will be downloaded automatically but can also be downloaded ma
 > You don't have to install PunishControl to all your sub-servers if you have a BungeeCord network.
 # Feature overview
 #### Menu system [BungeeCord native]
-PunishControls menus system provides an all-in-one dashboard
-over everything that's happening in the game.
+To our best knowledge, PunishControl is the first punishment plugin ever that offers native support. This means you can use the menu-system of PunishControl not only on Spigot but also on BungeeCord - Without having to install PunishControl on any subserver.
+You can manage everything that's happening in-game.
 ![Imgur](https://imgur.com/NjxQymI.png)
 ##### Groups
 PunishControl has an inbuild group system. These groups are used to determine which actions players should be allowed to take.
