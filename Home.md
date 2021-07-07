@@ -47,3 +47,9 @@ This frees from deciding how a player's violation should be handled over and ove
 #### Unban / Unmute reasons
 PunishControl features a way to log why a player's punishment was removed. This way you can keep track of your staff better.
 You can just append a reason when you unban a player: /unban <player> <reason>
+
+### Webinterface
+PunishControl also includes an easy to install web interface, which helps to monitor punishments even when you are not on your pc. It also features a clear rest API & server statistics.
+In contrast to some web-interfaces provided by competing plugins, the installation process is streamlined and very straightforward.
+More information here: https://github.com/Simplix-Softworks/PunishControl-Wiki/wiki/Webinterface-installation
+
