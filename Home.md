@@ -48,23 +48,4 @@ This frees from deciding how a player's violation should be handled over and ove
 PunishControl features a way to log why a player's punishment was removed. This way you can keep track of your staff better.
 You can just append a reason when you unban a player: /unban <player> <reason>
 
-# First steps
-#### Important commands
-The main command is /punishcontrol. /pun is an alias. <br>
-Permission: punishcontrol.commands.main <br>
-It will give you an overview of what to do next.
-![Imgur](https://imgur.com/qoCQ2Kp.png)
-
-/punishcontrol perms list  <br>
-Will give oyu an overview of all permissions that punishcontrol has. 
-![Imgur](https://imgur.com/5tsJlgn.png)
-#### Change locale
-![Imgur](https://imgur.com/FT5IjpZ.png)
-#### Setup MySQL
-![Imgur](https://imgur.com/dizhleT.png)
-# Further steps
-#### Commands
-#### Permissions
-#### Advanced settings
-#### Library system
 # Q&A
