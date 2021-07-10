@@ -1,7 +1,7 @@
 # First steps
 #### Important commands
 The main command is /punishcontrol. /pun is an alias. <br>
-Permission: punishcontrol.commands.main <br>
+Permission: punishcontrol.command.main <br>
 It will give you an overview of what to do next.
 ![Imgur](https://imgur.com/qoCQ2Kp.png)
 
