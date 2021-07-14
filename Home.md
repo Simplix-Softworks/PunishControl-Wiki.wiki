@@ -1,5 +1,3 @@
-![PunishControl Wiki](https://cdn.discordapp.com/attachments/651368918275063810/849332927916539904/40bcd7ed.png)
-
 ![PunishControl Wiki](https://pdom.icu/I/punish.png)
 
 Welcome to PunishControl. PunishControl is a powerful punishment plugin for Spigot & BungeeCord, Including a menu-system, group rights, templates, and much more.
