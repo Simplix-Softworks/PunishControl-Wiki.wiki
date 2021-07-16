@@ -1,5 +1,3 @@
-WIP
-
 # What can PunishControl do?
 
 ### Unique (BungeeCord Native) Menu system.
