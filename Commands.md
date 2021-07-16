@@ -38,4 +38,7 @@ Alias: N/a
 Required Permission: `punishcontrol.punishment.create.ban`
 
 This command will add a punishment to the defined player.  
-![Ban Command Result](https://pdom.icu/I/ban.png)
+
+<p align="left">
+  <img width="655" height="120" src="https://pdom.icu/I/ban.png>
+</p>
