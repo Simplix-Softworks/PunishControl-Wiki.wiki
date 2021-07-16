@@ -1,5 +1,3 @@
-![PunishControl Wiki](https://pdom.icu/I/punish.png)
-
 <p align="center">
   <img width="728" height="90" src="https://pdom.icu/I/punish.png">
 </p>
