@@ -1,6 +1,4 @@
-<p align="center">
-  <img width="3072" height="650" src="https://i.imgur.com/K76uywY.png">
-</p>
+![](https://i.imgur.com/K76uywY.png)
 Welcome to PunishControl. PunishControl is a powerful punishment plugin for Spigot & BungeeCord, Including a menu-system, group rights, templates, and much more.
 PunishControl is fully controllable with commands only and fully controllable with menus only.
 
