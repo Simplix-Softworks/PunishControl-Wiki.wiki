@@ -1,4 +1,15 @@
-Link to Cirrus
+All menus of PunishControl can be customized as wanted. If you wish to you can totally redisgn the way PunishControl looks like.
+Menus are contained in the menus/ folder.
+<p align="left">
+  <img width="704" height="501" src="https://i.imgur.com/vvM70zh.png">
+</p>
 
-https://github.com/Simplix-Softworks/Cirrus/wiki/Configuration
-https://github.com/Simplix-Softworks/Cirrus/wiki/Item-configuration
+***
+
+# Configuration
+### [Menu configuration](https://github.com/Simplix-Softworks/Cirrus/wiki/Configuration)
+### [Item configuration](https://github.com/Simplix-Softworks/Cirrus/wiki/Item-configuration)
+### See whats possible:
+<p align="left">
+  <img width="998" height="412" src="https://i.imgur.com/MKlCu7W.gif">
+</p>
