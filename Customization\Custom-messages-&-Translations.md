@@ -26,7 +26,7 @@ You can edit the messages within any .properties file. Changes won't be overridd
 
 **Message formatting**
 
-Messages containing '<' or '>' are represented using the MiniMessage format. Their keys usually start with comp or dynamic.comp. HEX colors are supported, Click & hover events can be added. You can learn more [here](https://docs.adventure.kyori.net/minimessage).
+Messages containing '<' or '>' are represented using [the MiniMessage format](https://docs.adventure.kyori.net/minimessage). Their keys usually start with comp or dynamic.comp. HEX colors are supported, Click & hover events can be added. You can learn more [here](https://docs.adventure.kyori.net/minimessage).
 ![Message Formatting Example](https://pdom.icu/I/msgformat.png)
 
 # Menu Local
