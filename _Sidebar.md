@@ -10,7 +10,7 @@ Learn:
 
 [Customization](https://github.com/Simplix-Softworks/PunishControl-Wiki/wiki/Customization):
 - [Configuration](https://github.com/Simplix-Softworks/PunishControl-Wiki/wiki/Customization%5CConfiguration)
-- [Custom messages & translations](https://github.com/Simplix-Softworks/PunishControl-Wiki/wiki/Customization%5CCustom-messages-&-Translations)
+- [Messages & translations](https://github.com/Simplix-Softworks/PunishControl-Wiki/wiki/Customization%5CCustom-messages-&-Translations)
 - [Menus](https://github.com/Simplix-Softworks/PunishControl-Wiki/wiki/Customization%5CMenus)
 
 Help:
