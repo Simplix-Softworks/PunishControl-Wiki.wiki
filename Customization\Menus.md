@@ -11,5 +11,5 @@ Menus are contained in the menus/ folder.
 ### [Item configuration](https://github.com/Simplix-Softworks/Cirrus/wiki/Item-configuration)
 ### See whats possible:
 <p align="left">
-  <img width="1082" height="267" src="https://i.imgur.com/SmHH5mY.gif">
+  <img width="1082" height="267" src="https://i.imgur.com/64Wcy7M.gif">
 </p>
