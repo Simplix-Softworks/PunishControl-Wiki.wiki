@@ -8,7 +8,7 @@ This page guides you on how to get the quickest and most efficient response.
 
 ## What You Should NEVER Do
 > The antidote to the section before.
-1. **Reloading** (AutoReload, PlugMan, ..) WILL break PunishControl. Do a clean server restart instead.
+1. **Reloading** (AutoReload, PlugMan, ..) This WILL break PunishControl. Do a clean server restart instead.
 2. Using unsupported forks of server software (e.g. forks of Paper, Spigot, Waterfall, BungeeCord). Some forks are known to contain issues.
    
 ### Support
