@@ -1,4 +1,5 @@
-If you have a question or a bug to report or just want to get a question answered, this page guides you on how to get the quickest and most efficient response.
+If you have a question or a bug to report or just want to get a question answered, read this carefully.
+This page guides you on how to get the quickest and most efficient response.
 
 ## Important before reporting issues
 1. Give it **ten minutes** and experiment. Either you do it, or we have to do it. We have limited time on this planet, and we would rather spend it on actual development and adding new features to the product.
@@ -6,11 +7,13 @@ If you have a question or a bug to report or just want to get a question answere
 3. Do a clean restart of the server and test whether the issue occurs again.
 
 ## What You Should NEVER Do
-1: **Reloading** (AutoReload, PlugMan, ..) WILL break PunishControl. Do a clean server restart instead.
-2: Using unsupported forks of server software (e.g. forks of Paper, Spigot, Waterfall, BungeeCord). Some forks are known to contain issues.
+> The antidote to the section before.
+1. **Reloading** (AutoReload, PlugMan, ..) WILL break PunishControl. Do a clean server restart instead.
+2. Using unsupported forks of server software (e.g. forks of Paper, Spigot, Waterfall, BungeeCord). Some forks are known to contain issues.
    
 ### Support
-
+We love to help you. If you encounter any sort of problems, feel free to ask us.
+Here is where to reach out.
 - [Create a new issue](https://github.com/Simplix-Softworks/PunishControl-Wiki/issues/new/choose) - Use this repository recommended, fastest. <br>
 - [Discord support](https://discord.simplixsoft.com/) - Join our Discord for real-time help. Not recommended to report issues.
 
