@@ -1,8 +1,8 @@
 # PunishControl Webinterface Installation
 ## Requirements
-* Apache2 webserver on a dedicated server or webspace
+* Apache2 web server on a dedicated server or webspace. We have also successfully installed the web interface on a LiteSpeed web server.
 * .htaccess files must be allowed
-* A MySQL database which has to be compatible with PHP MySQLi and have the MySQLi Native Driver enabled
+* A MySQL compatible database like MariaDB able to be used with PHP MySQLi and have the MySQLi Native Driver enabled
 * PHP 7.3 or higher
 * You must be using the plugin with a database (Can be changed if you don't already)
 
