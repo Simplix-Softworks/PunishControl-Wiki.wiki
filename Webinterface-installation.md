@@ -1,7 +1,8 @@
 # PunishControl Webinterface Installation
 ## Requirements
-* Apache2 web server on a dedicated server or webspace. We have also successfully installed the web interface on a LiteSpeed web server.
-* .htaccess files must be allowed
+* Apache2 web server on a dedicated server or webspace. `.htaccess` files must be enabled and allowed
+  * We have also successfully installed the web interface on a LiteSpeed web server. 
+  * Microsoft IIS is specifically **not** supported, but if someone were to translate the htaccess config files, it'd probbably work.
 * A MySQL compatible database like MariaDB able to be used with PHP MySQLi and have the MySQLi Native Driver enabled
 * PHP 7.3 or higher
 * You must be using the plugin with a database (Can be changed if you don't already)
@@ -47,3 +48,8 @@ This means that you have not installed wget. Take a look at this article: https:
 We have helped someone with this problem before facing the issue in a CPanel installation. To fix it, you need to enable the MYSQLi Native Driver. Here are some screenshots:
 ![](https://media.discordapp.net/attachments/863887772125495317/872103757310210098/unknown.png?width=1208&height=295)
 ![](https://media.discordapp.net/attachments/863887772125495317/872103937166151760/unknown.png?width=1054&height=657)
+
+### htaccess file not working
+There is this great article: https://www.keycdn.com/support/htaccess-not-working which might help you out. It explains how to troubleshoot htaccess files not working. Here are two quick fixes we have noticed being the source of problems the most:
+* The Redirect engine is not turned on. This is a very simple fix: https://stackoverflow.com/a/26324423/7335057
+* .htaccess files are not allowed in your vhost. Here is a possible fix as well as more information to research: https://stackoverflow.com/a/63202947/7335057 The keyword you might use to research is: `  AllowOverride all`
