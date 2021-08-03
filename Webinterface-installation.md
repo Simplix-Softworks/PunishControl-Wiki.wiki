@@ -1,9 +1,11 @@
 # PunishControl Webinterface Installation
 ## Requirements
-1. Apache2 webserver on a dedicated server or webspace
-2. A MySQL database which has to be compatible with PHP MySQLi and have the MySQLi Native Driver enabled
-3. PHP 7.3 or higher
-4. You must be using the plugin with a database (Can be changed if you don't already)
+* Apache2 webserver on a dedicated server or webspace
+* .htaccess files must be allowed
+* A MySQL database which has to be compatible with PHP MySQLi and have the MySQLi Native Driver enabled
+* PHP 7.3 or higher
+* You must be using the plugin with a database (Can be changed if you don't already)
+
 
 ## Installation Steps
 ### Linux
@@ -27,10 +29,6 @@
     - Your webserver files are usually located at `C:\xampp\htdocs`, but you can also find them by opening the `XAMPP Control Panel` and clicking on the button `Explorer`.
     - Open the installer in your webbrowser and follow the given instructions.
 
-## FAQ (Frequently Asked Questions)
-### wget: command not found
-This means that you have not installed wget. Take a look at this article: https://www.tecmint.com/install-wget-in-linux/
-
 ## Localization
 Currently, the following languages are supported:
 - **English** (100% Coverage)
@@ -40,3 +38,12 @@ Currently, the following languages are supported:
 
 ## Customization
 There is a folder called **customization**. Within this folder you will find a file called **overwrite.css**. This css file is imported after all proprietary styling, so you can use it to overwrite all styles to your liking.
+
+## Troubleshooting
+### wget: command not found
+This means that you have not installed wget. Take a look at this article: https://www.tecmint.com/install-wget-in-linux/
+
+### Missing the MySQLi Native Driver
+We have helped someone with this problem before facing the issue in a CPanel installation. To fix it, you need to enable the MYSQLi Native Driver. Here are some screenshots:
+![](https://media.discordapp.net/attachments/863887772125495317/872103757310210098/unknown.png?width=1208&height=295)
+![](https://media.discordapp.net/attachments/863887772125495317/872103937166151760/unknown.png?width=1054&height=657)
