@@ -8,6 +8,7 @@ Learn:
 - [Commands](https://github.com/Simplix-Softworks/PunishControl-Wiki/wiki/Commands)
 - [Permissions](https://github.com/Simplix-Softworks/PunishControl-Wiki/wiki/Permissions)
 - [API](https://github.com/Simplix-Softworks/PunishControl-Wiki/wiki/API)
+
 [Customization](https://github.com/Simplix-Softworks/PunishControl-Wiki/wiki/Customization):
 - [Configuration](https://github.com/Simplix-Softworks/PunishControl-Wiki/wiki/Customization%5CConfiguration)
 - [Messages & translations](https://github.com/Simplix-Softworks/PunishControl-Wiki/wiki/Customization%5CCustom-messages-&-Translations)
