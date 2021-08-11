@@ -18,7 +18,7 @@ Here is where to reach out.
 - [Discord support](https://discord.simplixsoft.com/) - Join our Discord for real-time help. Not recommended to report issues.
 
 
-**Important**
+**Important:**
 To get the PunishControl role on our support Discord, please ping Leonhard#0001.
 The verification system will be up & running soon.
 
