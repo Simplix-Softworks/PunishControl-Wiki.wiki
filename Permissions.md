@@ -55,3 +55,5 @@ Command | Permission | Description
 N/A | punishcontrol.notify.punishment.bypass.try | Read permission when a banned player tries to join
 N/A | punishcontrol.notify.punishment.creation.default | Read permission when a default punishment is created
 N/A | punishcontrol.notify.punishment.creation.silent | Read permission when a silent punishment is created
+/punishment alter shorten | punishcontrol.punishment.alter.shorten | Shorten a punishment
+/punishment alter reason | punishcontrol.punishment.alter.reason | Change the reason of a punishment
