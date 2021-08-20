@@ -30,7 +30,7 @@ Messages containing '<' or '>' are represented using [the MiniMessage format](ht
 ![Message Formatting Example](https://pdom.icu/I/msgformat.png)
 
 # Menu Local
-If desired, you can separately define the language for in-game menu's. You can do this within the following directory: `plugins/PunishControl/lang`
+If desired, you can separately define the language for in-game menus. You can do this within the following directory: `plugins/PunishControl/menus`
 
 There is only two languages currently available for menus. 
 Language | Filename | Translation | Available?
@@ -38,7 +38,7 @@ Language | Filename | Translation | Available?
 English  | en.properties | Native | Available
 German	 | de.properties | Native | Available
 
-To edit the menu language edit this block of code within the applicable .Properties file.
+To edit the menu language edit this block of code within the applicable .properties file.
 ```json
     "punishments": {
       "itemType": "CHEST",
