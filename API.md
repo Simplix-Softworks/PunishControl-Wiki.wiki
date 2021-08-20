@@ -14,7 +14,7 @@ It will only be available after the plugin is enabled.
 <dependency>
   <groupId>dev.simplix.plugins</groupId>
   <artifactId>punishcontrol-api</artifactId>
-  <version>2.0.0</version>
+  <version>2.0.1</version>
   <scope>provided</scope>
 </dependency>
 ```
