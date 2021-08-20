@@ -47,5 +47,5 @@ public void obtainInstance(){
 # Add Listener
 Static method:
 ```java
-PunishControlAPI#addListener
+PunishControlAPI#registerListener
 ```
