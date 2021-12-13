@@ -3,6 +3,7 @@
 - [Quick guide](https://github.com/Simplix-Softworks/PunishControl-Wiki/wiki/Quick-guide)
 - [Compatibility](https://github.com/Simplix-Softworks/PunishControl-Wiki/wiki/Compatibility)
 - [Webinterface ](https://github.com/Simplix-Softworks/PunishControl-Wiki/wiki/Webinterface-installation)
+- [Terms](https://github.com/Simplix-Softworks/PunishControl-Wiki/wiki/TOS)
 
 Learn: 
 - [Commands](https://github.com/Simplix-Softworks/PunishControl-Wiki/wiki/Commands)
